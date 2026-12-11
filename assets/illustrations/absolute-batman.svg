@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" fill="none">
+  <defs>
+    <linearGradient id="night" x1="155" y1="0" x2="166" y2="397" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#50545b"/>
+      <stop offset=".52" stop-color="#252a32"/>
+      <stop offset="1" stop-color="#101319"/>
+    </linearGradient>
+    <linearGradient id="cape" x1="73" y1="178" x2="276" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4c5158"/>
+      <stop offset=".5" stop-color="#171a20"/>
+      <stop offset="1" stop-color="#080a0e"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0" cy="0" r="1" gradientTransform="matrix(0 111 -111 0 238 124)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e6d9bb" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#e6d9bb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#night)" d="M0 0h320v400H0z"/>
+  <path fill="url(#moon)" d="M0 0h320v400H0z"/>
+  <circle cx="239" cy="119" r="43" fill="#d9d2c0" fill-opacity=".86"/>
+  <path fill="#171b22" d="M0 257h18v-54h23v38h12v-77h25v99h15v-50h21v35h19v-91h30v116h14v-61h24v44h15v-89h34v90h14v-45h31v193H0z"/>
+  <path fill="#f3d9a8" fill-opacity=".8" d="M26 219h8v13h-8zm62 14h8v12h-8zm72-27h9v12h-9zm56 25h8v13h-8zm61-42h9v12h-9zm-126 65h7v10h-7z"/>
+  <path stroke="#a9b0b4" stroke-opacity=".22" d="M0 301h320M0 328h320M22 257v143m30-115v115m67-88v88m35-142v142m74-121v121m44-113v113m28-77v77"/>
+  <path fill="url(#cape)" d="m116 181 29 16 17-11 38 17 33-5 41 53 24 149H49l24-142z"/>
+  <path fill="#3c4149" d="m123 182 27 19 14-10 26 14-12 39-35 22-50-26z"/>
+  <path fill="#171a20" d="m150 187 8-29 17-18 14 20 7 28-14 20-23-4z"/>
+  <path fill="#12151a" d="m153 165 3-39 14 18 10-20 10 41-18-8z"/>
+  <path fill="#15181e" d="m163 172 16-5 13 8-11 7z"/>
+  <path fill="#d5d9d7" d="m160 174 11 2-9 4zm20 0 9-2-7 7z"/>
+  <path fill="#242830" d="m112 223-53 34-24 62 25 8 53-57zm92 8 45 4 35 48-18 12-47-33z"/>
+  <path stroke="#898e94" stroke-opacity=".6" stroke-width="2" d="m136 213 31 26m-53 11-27 38m139-47 30 39m-70 11 2 78m-28-67-11 57m64-56 16 54"/>
+  <path fill="#c7c9c4" fill-opacity=".72" d="m70 267 18 26-15 4zm166-11 20 4 9 17-17-4z"/>
+  <path stroke="#a93f37" stroke-opacity=".65" stroke-width="2" d="M18 342h63m156-9h68M0 370h107m149-15h64"/>
+  <path fill="#d76a52" d="m278 338 4 18 4-18 18-4-18-4-4-18-4 18-18 4z"/>
+</svg>

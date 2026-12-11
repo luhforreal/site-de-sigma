@@ -14,4 +14,5 @@ statique local.
 - Recherche de comics et filtres de catalogue.
 - Panier interactif avec sous-total et suppression d’articles.
 - Liste de lecture et formulaire de newsletter de démonstration.
+- Couvertures illustrées en SVG, créées pour les univers de la sélection.
 - Mise en page responsive, sans dépendance ni service externe requis.

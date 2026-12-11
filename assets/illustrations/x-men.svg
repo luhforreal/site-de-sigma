@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" fill="none">
+  <defs>
+    <linearGradient id="dusk" x1="19" y1="23" x2="303" y2="382" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34294d"/>
+      <stop offset=".5" stop-color="#9a4855"/>
+      <stop offset="1" stop-color="#e1a061"/>
+    </linearGradient>
+    <linearGradient id="energy" x1="161" y1="146" x2="158" y2="347" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff0b0"/>
+      <stop offset=".4" stop-color="#e1a64c"/>
+      <stop offset="1" stop-color="#bd4558"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0" cy="0" r="1" gradientTransform="matrix(0 167 -148 0 163 217)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f6c971" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#f6c971" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#dusk)" d="M0 0h320v400H0z"/>
+  <path fill="url(#aura)" d="M0 0h320v400H0z"/>
+  <path stroke="#ffe4ba" stroke-opacity=".2" stroke-width="2" d="m-20 260 155-153 32 41L323 3m-343 70 150 144-39 40 170 160m-245-30 148-150m-145 15 222 226"/>
+  <path fill="#4a3555" fill-opacity=".72" d="m160 94 18 69 70-34-44 64 77 18-78 16 43 67-69-37-17 79-19-78-68 37 43-67-78-17 78-18-43-65 68 35z"/>
+  <path fill="#28233b" d="M0 307h28v-49h21v70h18v-96h27v84h18v-55h24v91h19v-76h23v59h23v-97h28v93h20v-71h25v123H0z"/>
+  <path fill="#e1aa64" fill-opacity=".72" d="M38 278h9v13h-9zm62-26h8v14h-8zm110 36h9v13h-9zm57-36h9v13h-9zm-133 94h8v12h-8z"/>
+  <path fill="#28243c" d="m39 252 30-40 41 8 23 43-18 40-48 12-36-28z"/>
+  <path fill="#dda16d" d="m66 220 9-25 23-7 18 16-2 27-22 14-22-11z"/>
+  <path fill="#201e34" d="m64 215 5-30 19 14 15-21 16 28-23-5z"/>
+  <path fill="#8f4e67" d="m64 267 43-9 40 42-8 100H40l15-85z"/>
+  <path fill="#312846" d="m34 278-28 53 18 11 38-42zm104-11 29 37-13 17-34-23z"/>
+  <path fill="#29243b" d="m125 226 27-43 43 1 32 47-20 50-57 8-34-29z"/>
+  <path fill="#f1c27d" d="m148 211 11-26 24-9 21 17 1 27-25 18-25-10z"/>
+  <path fill="#342842" d="m145 202 7-29 19 14 15-20 17 29-25-7z"/>
+  <path fill="url(#energy)" d="m139 258 45-12 47 26 23 52-28 17-32-33-2 93h-90l13-95-35 32-21-19 43-52z"/>
+  <path fill="#40305a" d="m125 268 41 9 29-14 20 16-24 33-18 6-13 98h-31l10-92-33 10-27-25z"/>
+  <path fill="#28243b" d="m221 235 24-33 32 4 21 38-12 42-35 13-32-24z"/>
+  <path fill="#bc7b69" d="m234 216 9-24 21-7 18 16-3 27-20 14-22-12z"/>
+  <path fill="#30263e" d="m230 210 7-28 17 16 14-19 16 29-23-6z"/>
+  <path fill="#b84e5a" d="m222 263 34-13 38 19 16 49-20 22-27-25-5 85h-77l17-88-22 25-15-16 31-45z"/>
+  <path stroke="#fff0bd" stroke-opacity=".75" stroke-width="2" d="m152 249 10 18 11-19m-100 29 19 20m162-25 16 18m-102 21 5 64m20-75 7 38"/>
+  <circle cx="167" cy="285" r="4" fill="#fff1bc"/>
+</svg>
