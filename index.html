@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Découvrez les comics Marvel et DC qui méritent une place dans votre collection."
+    />
+    <title>Panel Club — Comics à collectionner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span class="announcement__spark" aria-hidden="true">✳</span>
+      Livraison offerte dès 50 € <span class="announcement__separator">·</span>
+      Tes prochains univers t’attendent
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Panel Club, accueil">
+        <span class="brand__mark" aria-hidden="true">P</span>
+        <span>PANEL<span class="brand__light">CLUB</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#selection">Les comics</a>
+        <a href="#univers">Les univers</a>
+        <a href="#absolute">Absolute Batman <span class="nav-new">NOUVEAU</span></a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="search-box">
+          <span class="sr-only">Rechercher un comic</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 4.5 4.5"></path>
+          </svg>
+          <input id="search-input" type="search" placeholder="Un héros, un titre…" />
+        </label>
+        <button class="cart-button" id="open-cart" type="button" aria-label="Ouvrir le panier">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"></path>
+            <circle cx="10" cy="20" r="1"></circle>
+            <circle cx="18" cy="20" r="1"></circle>
+          </svg>
+          <span>Panier</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <p class="eyebrow"><span></span> LA BONNE PAGE, AU BON MOMENT</p>
+          <h1 id="hero-title">Le multivers<br />est à <span>toi.</span></h1>
+          <p class="hero__description">
+            Les grandes sagas Marvel et DC, les nouvelles timelines et les comics qui
+            changent la donne. Trouve ta prochaine obsession.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--lime" href="#selection">
+              Explorer la sélection <span aria-hidden="true">↗</span>
+            </a>
+            <div class="reader-note">
+              <span class="reader-note__avatars" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span><strong>+2 400</strong> lecteurs conquis</span>
+            </div>
+          </div>
+          <div class="hero__footnote"><span>01 — 03</span> TON PROCHAIN UNIVERS COMMENCE ICI</div>
+        </div>
+
+        <div class="hero-art" aria-label="Sélection de comics Marvel et DC">
+          <div class="hero-art__orbit hero-art__orbit--one"></div>
+          <div class="hero-art__orbit hero-art__orbit--two"></div>
+          <div class="hero-art__label"><span>CHOIX DE LA SEMAINE</span><strong>3 univers.<br />Zéro mauvais choix.</strong></div>
+          <div class="floating-comic floating-comic--back">
+            <div class="cover cover--cosmic">
+              <span class="cover__publisher">MARVEL · ELSEWHERE</span>
+              <span class="cover__title">NOUVELLE<br />FRONTIÈRE</span>
+              <span class="cover__figure cover__figure--star"></span>
+              <span class="cover__issue">UNE AUTRE TERRE</span>
+            </div>
+          </div>
+          <div class="floating-comic floating-comic--middle">
+            <div class="cover cover--gotham">
+              <span class="cover__publisher">DC · HORS CONTINUITÉ</span>
+              <span class="cover__title">BATMAN<br /><small>GOTHAM NOIR</small></span>
+              <span class="cover__figure cover__figure--bat"></span>
+              <span class="cover__issue">UNE VILLE. UNE OMBRE.</span>
+            </div>
+          </div>
+          <div class="floating-comic floating-comic--front">
+            <div class="cover cover--absolute">
+              <span class="cover__publisher">DC · ABSOLUTE UNIVERSE</span>
+              <span class="cover__title">BATMAN</span>
+              <span class="cover__subtitle">ABSOLUTE</span>
+              <span class="cover__figure cover__figure--absolute"></span>
+              <span class="cover__issue">UN NOUVEAU DÉPART</span>
+            </div>
+          </div>
+          <div class="art-sticker"><span>ISSUE</span><strong>#001</strong></div>
+          <div class="art-caption"><span class="art-caption__dot"></span> NOUVELLES HISTOIRES, NOUVELLES RÈGLES</div>
+        </div>
+      </section>
+
+      <section class="universe-strip" id="univers" aria-label="Explorer par univers">
+        <div class="strip-heading">
+          <p class="eyebrow">CHOISIS TA RÉALITÉ</p>
+          <span>01 <i>/</i> 03</span>
+        </div>
+        <div class="universe-list">
+          <button class="universe-card universe-card--marvel" type="button" data-filter="marvel">
+            <span class="universe-card__number">01</span>
+            <span class="universe-card__name">Marvel</span>
+            <span class="universe-card__tag">HÉROS. DEPUIS TOUJOURS.</span>
+            <span class="universe-card__arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="universe-card universe-card--dc" type="button" data-filter="dc">
+            <span class="universe-card__number">02</span>
+            <span class="universe-card__name">DC</span>
+            <span class="universe-card__tag">DES LÉGENDES, À TA FAÇON.</span>
+            <span class="universe-card__arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="universe-card universe-card--absolute" type="button" data-filter="absolute">
+            <span class="universe-card__number">03</span>
+            <span class="universe-card__name">DC <i>ABSOLUTE</i></span>
+            <span class="universe-card__tag">LES RÈGLES SONT FAITES POUR BOUGER.</span>
+            <span class="universe-card__arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="absolute-feature" id="absolute">
+        <div class="absolute-feature__art">
+          <div class="absolute-feature__halo"></div>
+          <div class="absolute-feature__grid"></div>
+          <div class="absolute-cover">
+            <span>DC · ABSOLUTE UNIVERSE</span>
+            <strong>BATMAN</strong>
+            <i>ABSOLUTE</i>
+            <div class="absolute-cover__silhouette"><b></b><span></span></div>
+            <small>IL NE POSSÈDE PAS GOTHAM.<br />IL LA DÉFEND.</small>
+          </div>
+          <span class="feature-index">DC / AU-001</span>
+        </div>
+        <div class="absolute-feature__copy">
+          <p class="eyebrow"><span></span> LE NOUVEL UNIVERS DC</p>
+          <h2>Absolute Batman.<br /><span>Sans filet.</span></h2>
+          <p class="absolute-feature__description">
+            Et si Batman n’avait ni fortune, ni manoir, ni Batcave ? Dans l’univers
+            Absolute, Bruce Wayne part de zéro. Une relecture puissante, brutale et
+            idéale pour commencer une nouvelle collection.
+          </p>
+          <div class="feature-details">
+            <div><span>LE POINT D’ENTRÉE</span><strong>Absolute Batman #1</strong></div>
+            <div><span>LE TON</span><strong>Urbain · Intense · Inédit</strong></div>
+          </div>
+          <button class="button button--light" type="button" data-filter="absolute">
+            Découvrir la série <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+        <span class="feature-watermark" aria-hidden="true">ABSOLUTE</span>
+      </section>
+
+      <section class="catalog" id="selection">
+        <div class="catalog-heading">
+          <div>
+            <p class="eyebrow">LA SÉLECTION DU CLUB</p>
+            <h2>Des histoires <span>à garder.</span></h2>
+          </div>
+          <a class="text-link" href="#selection">Tout le catalogue <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filtrer les comics">
+          <button class="filter-chip is-active" type="button" data-filter="all">Tout voir <span>06</span></button>
+          <button class="filter-chip" type="button" data-filter="marvel">Marvel</button>
+          <button class="filter-chip" type="button" data-filter="dc">DC</button>
+          <button class="filter-chip" type="button" data-filter="absolute">Absolute</button>
+          <span class="catalog-result" id="catalog-result">6 comics à découvrir</span>
+        </div>
+        <div class="product-grid" id="product-grid">
+          <article class="product-card" data-universe="marvel" data-name="ultimate spider-man tome 1 marvel miles morales">
+            <div class="product-card__cover product-card__cover--spider">
+              <span class="cover-stamp">MARVEL</span><span class="product-cover-title">ULTIMATE<br />SPIDER-MAN</span>
+              <span class="cover-art cover-art--web"></span><span class="product-cover-bottom">UN NOUVEL HÉROS. UNE AUTRE TERRE.</span>
+              <span class="product-badge">NOUVELLE SÉRIE</span>
+            </div>
+            <div class="product-meta"><span>MARVEL · ULTIMATE</span><button type="button" class="save-button" aria-label="Ajouter Ultimate Spider-Man à ma liste">♡</button></div>
+            <h3>Ultimate Spider-Man — Tome 1</h3>
+            <div class="product-bottom"><span>18,00 €</span><button class="add-button" type="button" data-add="ultimate-spider-man">Ajouter <b>+</b></button></div>
+          </article>
+          <article class="product-card" data-universe="absolute" data-name="absolute batman numero 1 dc gotham">
+            <div class="product-card__cover product-card__cover--absolute">
+              <span class="cover-stamp">DC · ABSOLUTE</span><span class="product-cover-title">BATMAN</span>
+              <span class="cover-subtitle">ABSOLUTE</span><span class="cover-art cover-art--bat"></span>
+              <span class="product-cover-bottom">UN NOUVEAU DÉPART.</span><span class="product-badge product-badge--lime">LE DÉPART IDÉAL</span>
+            </div>
+            <div class="product-meta"><span>DC · ABSOLUTE UNIVERSE</span><button type="button" class="save-button" aria-label="Ajouter Absolute Batman numéro 1 à ma liste">♡</button></div>
+            <h3>Absolute Batman — N° 1</h3>
+            <div class="product-bottom"><span>4,90 €</span><button class="add-button" type="button" data-add="absolute-batman-1">Ajouter <b>+</b></button></div>
+          </article>
+          <article class="product-card" data-universe="marvel" data-name="ultimate x-men tome 1 marvel mutant">
+            <div class="product-card__cover product-card__cover--xmen">
+              <span class="cover-stamp">MARVEL · ULTIMATE</span><span class="product-cover-title">ULTIMATE<br />X-MEN</span>
+              <span class="cover-art cover-art--x"></span><span class="product-cover-bottom">UNE GÉNÉRATION À PART.</span>
+              <span class="product-badge">NOUVELLE SÉRIE</span>
+            </div>
+            <div class="product-meta"><span>MARVEL · ULTIMATE</span><button type="button" class="save-button" aria-label="Ajouter Ultimate X-Men à ma liste">♡</button></div>
+            <h3>Ultimate X-Men — Tome 1</h3>
+            <div class="product-bottom"><span>18,00 €</span><button class="add-button" type="button" data-add="ultimate-x-men">Ajouter <b>+</b></button></div>
+          </article>
+          <article class="product-card" data-universe="dc" data-name="superman les derniers jours dc metropolis">
+            <div class="product-card__cover product-card__cover--superman">
+              <span class="cover-stamp">DC · ELSEWORLDS</span><span class="product-cover-title">SUPERMAN<br /><small>LES DERNIERS JOURS</small></span>
+              <span class="cover-art cover-art--sun"></span><span class="product-cover-bottom">UNE LÉGENDE. UNE FIN ?</span>
+            </div>
+            <div class="product-meta"><span>DC · HORS CONTINUITÉ</span><button type="button" class="save-button" aria-label="Ajouter Superman à ma liste">♡</button></div>
+            <h3>Superman — Les derniers jours</h3>
+            <div class="product-bottom"><span>22,00 €</span><button class="add-button" type="button" data-add="superman-last-days">Ajouter <b>+</b></button></div>
+          </article>
+          <article class="product-card" data-universe="absolute" data-name="absolute wonder woman numero 1 dc amazon">
+            <div class="product-card__cover product-card__cover--wonder">
+              <span class="cover-stamp">DC · ABSOLUTE</span><span class="product-cover-title">WONDER<br />WOMAN</span>
+              <span class="cover-subtitle">ABSOLUTE</span><span class="cover-art cover-art--lasso"></span>
+              <span class="product-cover-bottom">NÉE DANS UN MONDE SANS DIEUX.</span>
+              <span class="product-badge product-badge--lime">UNIVERS ABSOLUTE</span>
+            </div>
+            <div class="product-meta"><span>DC · ABSOLUTE UNIVERSE</span><button type="button" class="save-button" aria-label="Ajouter Absolute Wonder Woman à ma liste">♡</button></div>
+            <h3>Absolute Wonder Woman — N° 1</h3>
+            <div class="product-bottom"><span>4,90 €</span><button class="add-button" type="button" data-add="absolute-wonder-woman">Ajouter <b>+</b></button></div>
+          </article>
+          <article class="product-card" data-universe="marvel" data-name="ultimate black panther tome 1 marvel wakanda">
+            <div class="product-card__cover product-card__cover--panther">
+              <span class="cover-stamp">MARVEL · ULTIMATE</span><span class="product-cover-title">ULTIMATE<br />BLACK PANTHER</span>
+              <span class="cover-art cover-art--panther"></span><span class="product-cover-bottom">LE WAKANDA, AUTREMENT.</span>
+            </div>
+            <div class="product-meta"><span>MARVEL · ULTIMATE</span><button type="button" class="save-button" aria-label="Ajouter Ultimate Black Panther à ma liste">♡</button></div>
+            <h3>Ultimate Black Panther — Tome 1</h3>
+            <div class="product-bottom"><span>18,00 €</span><button class="add-button" type="button" data-add="ultimate-black-panther">Ajouter <b>+</b></button></div>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>Aucun comic ne correspond. Essaie un autre héros ou univers.</p>
+      </section>
+
+      <section class="club-banner">
+        <div class="club-banner__icon" aria-hidden="true">✳</div>
+        <div><p class="eyebrow">LE CLUB DES CURIEUX</p><h2>Une bonne histoire<br />se partage.</h2></div>
+        <p>Les nouveautés, les conseils de lecture et les pépites qu’on a envie de faire découvrir. Pas de spoilers, promis.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <label class="sr-only" for="email-input">Ton adresse e-mail</label>
+          <input id="email-input" type="email" placeholder="ton@email.fr" required />
+          <button type="submit" aria-label="S'inscrire à la newsletter">↗</button>
+        </form>
+        <span class="newsletter-message" id="newsletter-message" aria-live="polite"></span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand--footer" href="#"><span class="brand__mark" aria-hidden="true">P</span><span>PANEL<span class="brand__light">CLUB</span></span></a>
+      <span>De belles histoires, pour tous les univers.</span>
+      <span>© 2025 PANEL CLUB <i>·</i> Une boutique de fans, par des fans.</span>
+    </footer>
+
+    <div class="cart-overlay" id="cart-overlay" hidden>
+      <button class="cart-backdrop" id="close-cart-backdrop" type="button" aria-label="Fermer le panier"></button>
+      <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+        <div class="cart-drawer__heading"><div><p class="eyebrow">TON BUTIN</p><h2 id="cart-title">Mon panier <span id="drawer-count">(0)</span></h2></div><button id="close-cart" class="close-button" type="button" aria-label="Fermer">×</button></div>
+        <div class="cart-items" id="cart-items"><p class="cart-empty">Ton panier est encore dans une autre timeline.</p></div>
+        <div class="cart-summary"><div><span>Sous-total</span><strong id="cart-total">0,00 €</strong></div><p>Livraison offerte à partir de 50 €.</p><button class="button button--lime checkout-button" type="button">Passer commande <span aria-hidden="true">↗</span></button></div>
+      </aside>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
